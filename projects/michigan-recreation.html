@@ -7,17 +7,43 @@
   <title>Michigan Recreation · Product Discovery Case Study · Nkwa Onwudiwe</title>
   <link rel="stylesheet" href="../css/style.css">
   <style>
-    .rec-lead{max-width:76ch;font-size:1.2rem;color:#53675a}.rec-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin:30px 0}.rec-card{background:#e5eadf;border-radius:16px;padding:25px}.rec-card p{margin-bottom:0}.rec-card small{font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:#556a58}.rec-artifact{margin:35px 0}.rec-artifact img{width:100%;height:auto;border:1px solid #d9dbd3;border-radius:12px}.rec-artifact figcaption{margin-top:12px;font-size:.85rem;color:#657168}.rec-table{width:100%;border-collapse:collapse;margin:28px 0}.rec-table th,.rec-table td{padding:15px 12px;border-bottom:1px solid #d9dbd3;text-align:left;vertical-align:top}.rec-table th{color:#526558}.rec-steps{display:grid;gap:18px;margin:30px 0}.rec-step{border-left:3px solid #83986c;padding:9px 0 9px 24px}.rec-step h3{margin:0 0 8px}.rec-step p{margin:0}.rec-pending{border:1px dashed #a3b39b;background:#eef0e9;padding:24px;border-radius:15px;margin:30px 0}.rec-links{display:flex;flex-wrap:wrap;gap:18px;margin:24px 0}.rec-note{color:#53675a;font-size:.93rem}.rec-highlight{font-size:1.3rem;font-weight:700;max-width:65ch} .rec-metrics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:28px 0}.rec-metric{border:1px solid #d5dccf;background:#edf1e7;border-radius:14px;padding:19px}.rec-metric strong{display:block;font:800 clamp(1.6rem,2.5vw,2.7rem) Manrope,sans-serif;line-height:1.15}.rec-metric small{display:block;font-size:.85rem;color:#57665b;margin-top:8px}.rec-evidence{border-left:3px solid #83986c;padding-left:19px;margin:25px 0}.rec-evidence h3{margin-bottom:7px}.rec-alert{border:1px solid #e2d3a5;background:#faf4df;border-radius:14px;padding:20px;margin:25px 0}@media(max-width:760px){.rec-metrics{grid-template-columns:repeat(2,minmax(0,1fr))}.rec-cards{grid-template-columns:1fr}.rec-table{display:block;overflow-x:auto}}
-    .rec-feature-artifact{margin:48px 0 54px;padding:32px 0;border-top:1px solid #d9dbd3;border-bottom:1px solid #d9dbd3}.rec-feature-artifact h3{font-size:clamp(1.4rem,2.5vw,2.25rem);margin:8px 0 15px}.rec-feature-artifact .rec-artifact{margin:26px 0 16px}.rec-feature-artifact .rec-artifact img{width:100%;object-fit:contain;background:#fff;box-shadow:0 5px 24px #1e29250d}.rec-feature-artifact a:not(.pill-link){font-weight:700}.rec-role{margin:30px 0 10px;padding:24px 28px;border-radius:16px;background:#e9eee3;border-left:4px solid #82966b}.rec-role .eyebrow{margin-bottom:8px}.rec-role p:last-child{margin-bottom:0}.rec-feasibility{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:25px 0}.rec-feasibility>div{background:#e9eee3;padding:20px;border-radius:14px}.rec-feasibility span{font-size:.95rem}.rec-feasibility p{font-size:.91rem;margin:10px 0 0}.rec-demo-links{display:flex;flex-wrap:wrap;align-items:center;gap:14px 24px;margin:30px 0 16px}.rec-secondary-link{font-weight:700}@media(max-width:760px){.rec-feasibility{grid-template-columns:1fr}.rec-feature-artifact{padding:25px 0}.rec-role{padding:20px}}
-    /* Prototype gallery: same quiet editorial aesthetic as the research artifacts */
-    .rec-prototype-gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,265px),1fr));gap:20px;margin:30px 0 34px}
-    .rec-prototype-shot{margin:0;border:1px solid #d9dbd3;background:#fff;border-radius:14px;overflow:hidden}
-    .rec-prototype-shot img{display:block;width:100%;height:auto;object-fit:contain;max-height:380px;background:#f1f3ed}
-    .rec-prototype-shot figcaption{padding:16px 18px;color:#53675a;font-size:.89rem;line-height:1.55}
-    .rec-prototype-shot figcaption strong{color:#1d2924}
-    .rec-video-wrap{margin:40px 0;border-top:1px solid #d9dbd3;padding-top:28px}
-    .rec-video-wrap video{display:block;aspect-ratio:16/9;background:#1d2924;border-radius:14px;margin-top:18px}
-    [hidden]{display:none!important}
+
+  /* Student App: primary visual narrative */
+  .rec-student-gallery {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 16px;
+  }
+  
+  /* Complementary Gym Display */
+  .rec-supporting-experience {
+    margin-top: 56px;
+    padding-top: 32px;
+    border-top: 1px solid #d9dbd3;
+  }
+  
+  .rec-supporting-experience > p {
+    max-width: 68ch;
+  }
+  
+  .rec-gym-gallery {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    max-width: 760px;
+  }
+  
+  /* Responsive layouts */
+  @media (max-width: 1050px) {
+    .rec-student-gallery {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+  
+  @media (max-width: 600px) {
+    .rec-student-gallery,
+    .rec-gym-gallery {
+      grid-template-columns: 1fr;
+    }
+  }
+
   </style>
 </head>
 <body>
@@ -64,80 +90,136 @@
 <p class="eyebrow">02 / Product strategy</p><h2>We broadened the idea beyond a workout planner.</h2>
 <p>Feedback on our first submission prompted us to distinguish <strong>Michigan Recreation as the institutional customer and buyer</strong> from <strong>students as the end users</strong>, strengthen competitor analysis, and explain operational value alongside student benefits. The subsequent strategy explored a connected smart-recreation experience rather than only a mobile workout-planning feature.</p>
 <div class="rec-steps">
-<div class="rec-step"><h3>A. Mobile app enhancement</h3><p>Communicate facility crowd levels, workout-planning options, and alternatives before arrival.</p></div>
-<div class="rec-step"><h3>B. On-site displays</h3><p>Help students decide where to go at entrances and other physical decision points.</p></div>
-<div class="rec-step"><h3>C. Responsive web dashboard</h3><p>Make facility-demand information accessible without depending on one app.</p></div>
-<div class="rec-step"><h3>D. Advanced facility monitoring</h3><p>Explore zone maps, occupancy sensors, and limited machine-level availability monitoring, subject to feasibility and privacy review.</p></div>
-</div>
-<p>Our proposed pilot centered on one facility, using basic occupancy information and busy-time patterns first, with more granular zone or equipment monitoring treated as a riskier later capability.</p>
-<div class="rec-feature-artifact">
-<p class="eyebrow">My artifact / Assignment 02</p>
-<h3>Mapping the service, not just the screen</h3>
-<p>I contributed to our service blueprint in FigJam. It traces six stages—<strong>Decide, Choose, Arrive &amp; Check In, Navigate &amp; Work Out, Leave &amp; Reflect, and Return</strong>—and links customer actions to visible touchpoints, backstage activity, and support processes. This helped us consider what Michigan Recreation would need to operate the experience, not only what students would see.</p>
-<figure class="rec-artifact"><a href="../assets/recreation/service-blueprint.jpg" target="_blank" rel="noopener noreferrer"><img src="../assets/recreation/service-blueprint.jpg" alt="Creation Crew's real FigJam service blueprint matrix with six journey stages, physical evidence, customer actions, frontstage, backstage, support processes, and a pain points table" loading="lazy"></a><figcaption>Assignment #2 / Service blueprint, including frontstage, backstage, support processes and pain points. Open for larger view.</figcaption></figure>
-<p><a href="https://www.figma.com/board/kVVASpC7KqgLOuMQEsXW90/Creation-Crew--Service-Blueprint?node-id=0-1" target="_blank" rel="noopener noreferrer">Explore the full service blueprint in FigJam ↗</a></p>
-</div>
-<div class="rec-feature-artifact">
-<p class="eyebrow">My analysis / Assignment 02</p>
-<h3>Feasibility shaped the rollout</h3>
-<p>My feasibility contribution evaluated the technology and operational dependencies behind the experience. We treated <strong>facility-level crowd estimates</strong> as the most practical starting point, <strong>zone-level monitoring</strong> as moderately feasible, and <strong>machine-level availability</strong> as the riskiest capability requiring a limited pilot. This was a qualitative assessment, not a measured engineering benchmark.</p>
-<div class="rec-feasibility" role="group" aria-label="Qualitative feasibility priorities">
-<div><span><strong>Start with</strong> — facility-level demand</span><p>Explore historical, de-identified MCard check-in data and simple Low / Moderate / Busy estimates.</p></div>
-<div><span><strong>Evaluate next</strong> — workout zones</span><p>Validate data access, sensor accuracy, accessibility, installation, and support needs.</p></div>
-<div><span><strong>Pilot cautiously</strong> — individual machines</span><p>Test a small set of high-demand equipment; show status unavailable if the data cannot be trusted.</p></div>
-</div>
-<p class="rec-note">This phased approach keeps infrastructure, privacy, recurring costs, and data quality visible as product decisions—not assumptions of a completed deployment.</p>
-</div>
-<table class="rec-table"><thead><tr><th>Desired outcome</th><th>How the team proposed evaluating it</th></tr></thead><tbody><tr><td>Student workout efficiency</td><td>Time spent searching or waiting; workout completion</td></tr><tr><td>Facility utilization</td><td>Peak-period congestion and alternative space usage</td></tr><tr><td>Operational decisions</td><td>Staff usefulness ratings and decisions informed by demand data</td></tr></tbody></table>
-<p><strong>Desirability:</strong> evidence of crowding and scheduling difficulties suggested a meaningful problem. <strong>Viability:</strong> Michigan Recreation would need sufficient operational benefits to justify a paid solution. <strong>Feasibility:</strong> existing check-in data and facility-level estimates were more practical starting points than comprehensive machine-level monitoring.</p>
-</section>
-<section class="wrap case-section">
-<p class="eyebrow">03 / Assumption testing</p><h2>A real pain point doesn't guarantee adoption.</h2>
-<p>We mapped assumptions across desirability, usability, viability, feasibility, and ethics, then prioritized four leap-of-faith questions: D1 equipment-search frustration, D2 pre-visit crowd checking, D4 willingness to modify workouts, and E2 understanding of occupancy-data practices. We collected student survey responses and reviewed secondary sources. The survey findings below come from <strong>14 student respondents</strong>; they are exploratory, not representative of all Michigan Recreation users.</p>
-<div class="rec-metrics" aria-label="Selected survey findings from 14 students">
-<div class="rec-metric"><strong>13/14</strong><small>Experienced an equipment-related issue (92.9%)</small></div>
-<div class="rec-metric"><strong>2/14</strong><small>Actually checked facility crowd levels (14.3%)</small></div>
-<div class="rec-metric"><strong>10/14</strong><small>Adjusted their workout because of conditions (71.4%)</small></div>
-<div class="rec-metric"><strong>6/14</strong><small>Correctly understood the proposed occupancy data (42.9%)</small></div>
-</div>
-<h3>What the four tests told us</h3>
-<table class="rec-table"><thead><tr><th scope="col">Assumption</th><th scope="col">Observed evidence</th><th scope="col">Interpretation and response</th></tr></thead><tbody>
-<tr><td><strong>D1</strong><br>Equipment issues are common</td><td>13/14 reported an equipment-related issue.</td><td><strong>Supported in the report.</strong> Continue exploring machine availability as a direct student benefit.</td></tr>
-<tr><td><strong>D2</strong><br>Students consult crowd information</td><td>8/14 checked <em>or considered</em> crowding, but only 2/14 actually checked it.</td><td><strong>Qualified / adoption unresolved.</strong> The report labels D2 supported, but the combined measure cannot establish an existing checking habit. Test actual use separately.</td></tr>
-<tr><td><strong>D4</strong><br>Students modify workouts</td><td>10/14 reported changing an exercise, area, or both.</td><td><strong>Supported in the report.</strong> Explore useful equipment and exercise substitutions; this behavior does not by itself validate a specific recommendation feature.</td></tr>
-<tr><td><strong>E2</strong><br>Students understand data use</td><td>6/14 correctly identified collected data; 6/14 were unsure and 2/14 believed individual data would be collected.</td><td><strong>Inconclusive in the report.</strong> Rewrite the privacy explanation and retest comprehension and data-use understanding.</td></tr>
-</tbody></table>
-<div class="rec-alert"><strong>Research-method caveat.</strong> The Assignment #3 document reports different success thresholds in its methodology table versus the results section (for example, D4 is listed as 8/10 in one place and 54.5% in another). For the portfolio, we report the raw counts and the team's stated conclusions, while avoiding claims that every original threshold was consistently pre-specified and met.</div>
-<div class="rec-evidence"><h3>The unexpected insight</h3><p>Students reported real equipment friction, but checking gym occupancy was uncommon. The report also found only 28.6% reporting high likelihood of using real-time crowd information, versus 64.3% reporting low likelihood. This weakened the assumption that visibility alone would drive product adoption.</p></div>
-<div class="rec-evidence"><h3>The decision the evidence changed</h3><p>Rather than positioning crowd monitoring as the primary value proposition, the team proposed prioritizing <strong>equipment-level availability and actionable workout alternatives</strong>, with crowd status as a supporting signal. We would test whether this narrower, more practical value proposition earns habitual use before investing in high-cost monitoring infrastructure.</p></div>
-<div class="rec-evidence"><h3>Responsible use of facility data</h3><p>Even though 78.6% of respondents indicated comfort or strong comfort with the proposed privacy approach, only 42.9% correctly understood the proposed data collection. We would explicitly explain what is collected, what is not collected, why it matters, and how the information is used—then retest comprehension.</p></div>
-<p class="rec-note">Source: Creation Crew, <em>Assumption Mapping, Testing, &amp; Prototypes</em>, pp. 7–9 (Fall 2026). The survey is exploratory; use the actual questionnaire, raw responses, and analysis in an appendix if sharing is permitted.</p>
-</section>
-<section class="wrap case-section" id="prototype">
-<p class="eyebrow">04 / Prototype and iteration</p>
-<h2>From crowd awareness to practical workout decisions.</h2>
-<p>Our team built a clickable Figma Make concept to explore three moments in a gym visit: understanding facility conditions, locating equipment, and adapting when a preferred workout option is unavailable. These screens use simulated information; they are not connected to live Michigan Recreation systems.</p>
-<p>Our research shaped the emphasis: <strong>13 of 14</strong> respondents reported equipment-related problems, yet only <strong>2 of 14</strong> had actively checked gym crowd levels beforehand. We therefore prioritized actionable equipment information and alternatives, with facility crowding as supporting context.</p>
-<div class="rec-prototype-gallery" aria-label="Screens from the interactive prototype">
-  <figure class="rec-prototype-shot" id="screen-demand" hidden>
-    <a href="../assets/recreation/prototype-01-demand.png" target="_blank" rel="noopener noreferrer">
-      <img src="../assets/recreation/prototype-01-demand.png" alt="Actual Figma Make screenshot showing how students check facility demand before a workout" loading="lazy">
+
+  
+<!-- STUDENT APP: PRIMARY EXPERIENCE -->
+
+<h3>Student App — Plan, Inform, Adapt</h3>
+
+<p>
+  The student-facing experience helps students
+  compare recreation facilities, understand
+  simulated demand, and make informed workout
+  decisions before arriving.
+</p>
+
+<div class="rec-prototype-gallery rec-student-gallery"
+     aria-label="Student App prototype screens">
+
+  <figure class="rec-prototype-shot">
+    <a href="../assets/recreation/student-01-compare-facilities.png"
+       target="_blank" rel="noopener noreferrer">
+      <img src="../assets/recreation/student-01-compare-facilities.png"
+           alt="Comparison of simulated crowd levels at NCRB and IMSB"
+           loading="lazy">
     </a>
-    <figcaption><strong>01 / Understand demand.</strong> A quick facility-level signal supports planning, without requiring crowd data to be the sole reason to visit.</figcaption>
+    <figcaption>
+      <strong>01 / Compare facilities.</strong>
+      Compare NCRB and IMSB before deciding
+      where to work out.
+    </figcaption>
   </figure>
-  <figure class="rec-prototype-shot" id="screen-equipment" hidden>
-    <a href="../assets/recreation/prototype-02-equipment.png" target="_blank" rel="noopener noreferrer">
-      <img src="../assets/recreation/prototype-02-equipment.png" alt="Actual Figma Make screenshot showing equipment availability within a campus recreation facility" loading="lazy">
+
+  <figure class="rec-prototype-shot">
+    <a href="../assets/recreation/student-02-facility-demand.png"
+       target="_blank" rel="noopener noreferrer">
+      <img src="../assets/recreation/student-02-facility-demand.png"
+           alt="NCRB facility overview with simulated occupancy and busy times"
+           loading="lazy">
     </a>
-    <figcaption><strong>02 / Find usable equipment.</strong> Prioritize the availability questions students repeatedly raised in research.</figcaption>
+    <figcaption>
+      <strong>02 / Understand demand.</strong>
+      Review simulated occupancy and typical
+      busy times to plan a visit.
+    </figcaption>
   </figure>
-  <figure class="rec-prototype-shot" id="screen-alternative" hidden>
-    <a href="../assets/recreation/prototype-03-alternatives.png" target="_blank" rel="noopener noreferrer">
-      <img src="../assets/recreation/prototype-03-alternatives.png" alt="Actual Figma Make screenshot showing an alternative exercise or equipment option" loading="lazy">
+
+  <figure class="rec-prototype-shot">
+    <a href="../assets/recreation/student-03-find-equipment.png"
+       target="_blank" rel="noopener noreferrer">
+      <img src="../assets/recreation/student-03-find-equipment.png"
+           alt="Equipment browser with category filters and station statuses"
+           loading="lazy">
     </a>
-    <figcaption><strong>03 / Adapt the workout.</strong> A useful next step matters more than simply knowing that the gym is busy.</figcaption>
+    <figcaption>
+      <strong>03 / Find equipment.</strong>
+      Filter equipment by workout category
+      and explore proposed availability.
+    </figcaption>
   </figure>
+
+  <figure class="rec-prototype-shot">
+    <a href="../assets/recreation/student-04-equipment-status.png"
+       target="_blank" rel="noopener noreferrer">
+      <img src="../assets/recreation/student-04-equipment-status.png"
+           alt="Available and occupied benches with simulated wait information"
+           loading="lazy">
+    </a>
+    <figcaption>
+      <strong>04 / Make a decision.</strong>
+      Identify available equipment or consider
+      alternatives when a station is occupied.
+    </figcaption>
+  </figure>
+
 </div>
+
+<!-- GYM DISPLAY: COMPLEMENTARY EXPERIENCE -->
+
+<div class="rec-supporting-experience">
+
+  <p class="eyebrow">A complementary experience</p>
+
+  <h3>Extending the experience inside the gym.</h3>
+
+  <p>
+    The Gym Display complements the Student App
+    by presenting equipment status and workout
+    alternatives to students already on-site.
+    This concept uses simulated station information.
+  </p>
+
+  <div class="rec-prototype-gallery rec-gym-gallery"
+       aria-label="Gym Display prototype screens">
+
+    <figure class="rec-prototype-shot">
+      <a href="../assets/recreation/gym-01-station-overview.png"
+         target="_blank" rel="noopener noreferrer">
+        <img src="../assets/recreation/gym-01-station-overview.png"
+             alt="Gym Display showing available, occupied, and out-of-service stations"
+             loading="lazy">
+      </a>
+      <figcaption>
+        <strong>01 / Station status.</strong>
+        See a facility's simulated equipment
+        availability at a glance.
+      </figcaption>
+    </figure>
+
+    <figure class="rec-prototype-shot">
+      <a href="../assets/recreation/gym-02-workout-alternatives.png"
+         target="_blank" rel="noopener noreferrer">
+        <img src="../assets/recreation/gym-02-workout-alternatives.png"
+             alt="Gym Display recommending treadmill alternatives"
+             loading="lazy">
+      </a>
+      <figcaption>
+        <strong>02 / Adapt the workout.</strong>
+        Explore an alternative exercise or
+        piece of equipment when a station is occupied.
+      </figcaption>
+    </figure>
+
+  </div>
+
+</div>
+
+<p class="rec-note">
+  All occupancy percentages, equipment statuses,
+  and wait estimates shown are simulated concept
+  data rather than live Michigan Recreation information.
+</p>
+  
 <div class="rec-steps">
   <div class="rec-step"><h3>01 / Check the environment</h3><p>See simulated facility demand, with clear status labels and an opportunity to compare available spaces.</p></div>
   <div class="rec-step"><h3>02 / Find usable equipment</h3><p>Review proposed equipment-status information so students can decide where to go next.</p></div>
